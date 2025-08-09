@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "plFl5JnlOnYdZczqqMfxy0v2JTn4FwkS1hhKQstrWqk=",
+  "Source": "LMSapi",
+  "BasePath": "_content/LMSapi",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
